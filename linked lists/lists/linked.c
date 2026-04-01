@@ -1,0 +1,1 @@
+// @information; to be honest, i lowkey don't like coding in C time to time, so i switched to linked.cpp ;0
